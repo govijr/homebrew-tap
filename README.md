@@ -1,20 +1,10 @@
-# Govijr Tap
+# Homebrew tap
 
-## How do I install packages?
+Install [sysmon](https://github.com/govijr/TUITron/tree/main/examples/sysmon), a macOS terminal system monitor and app benchmarking tool:
 
-`brew install govijr/tap/<package>`
-
-You can also run `brew tap govijr/tap` and then install by name.
-If a formula and a cask share a name, use `brew install --cask` to select the cask.
-
-Or, in a `brew bundle` `Brewfile`:
-
-```ruby
-tap "govijr/tap"
-brew "<formula>"
-cask "<cask>"
+```sh
+brew tap govijr/tap
+brew install sysmon
 ```
 
-## Documentation
-
-`brew help`, `man brew` or check [Homebrew's documentation](https://docs.brew.sh).
+Run `sysmon --help` or `sysmon bench --help` for available commands. The live dashboard requires a terminal supporting the kitty graphics protocol. The formula currently pins a published TUITron commit; update its URL, version and SHA-256 together when releasing a new version.
