@@ -1,9 +1,9 @@
 class TerminalActivity < Formula
   desc "Chip-inspired macOS terminal activity monitor"
   homepage "https://github.com/govijr/terminal-activity"
-  url "https://github.com/govijr/terminal-activity/archive/392efe71fd7a6117c98352578aba8a9e1363d2be.tar.gz"
-  version "0.1.0.20261211"
-  sha256 "fcbfbb0bbd2a03aef85a8549db8519046bd429f8ce73471b2beac1c5f74ff8f3"
+  url "https://github.com/govijr/terminal-activity/archive/d312f6691033a92803bbe189e9689f97c7f10203.tar.gz"
+  version "0.1.0.20261213"
+  sha256 "c9c77d04d4d2eab2fa926b2a00342d72a191fbaaa0e793a799d6f7a775271861"
   license "MIT"
 
   depends_on "cmake" => :build
@@ -17,6 +17,6 @@ class TerminalActivity < Formula
 
   test do
     assert_match "terminal-activity: watch this Mac", shell_output("#{bin}/terminal-activity --help")
-    assert_match "CPU", shell_output("#{bin}/terminal-activity --dump --no-network --interval 0.5")
+    assert_match "Temp", shell_output("#{bin}/terminal-activity --dump --no-network --interval 0.5")
   end
 end
