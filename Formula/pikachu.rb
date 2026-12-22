@@ -2,30 +2,30 @@
 class Pikachu < Formula
   desc "Fast, minimal coding agent in one C++ binary"
   homepage "https://github.com/govijr/Pikachu"
-  version "0.2.2"
+  version "0.2.3"
   license "MIT"
 
   on_macos do
     depends_on macos: :ventura
     on_arm do
-      url "https://github.com/govijr/Pikachu/releases/download/v0.2.2/pikachu-macos-arm64.tar.gz"
-      sha256 "e39a2239a538e5006bc3c4a2179b582d52ccf0c3428115084f0390df0515653b"
+      url "https://github.com/govijr/Pikachu/releases/download/v0.2.3/pikachu-macos-arm64.tar.gz"
+      sha256 "af401d200a6c9bb6b51946046f745fe3b71c06282819c9ca5a60ebd45400d458"
     end
     on_intel do
-      url "https://github.com/govijr/Pikachu/releases/download/v0.2.2/pikachu-macos-x86_64.tar.gz"
-      sha256 "e276ec4bda7b40065a013f7d843c24b7b75a0c8a981f836cd64e215460c2e24c"
+      url "https://github.com/govijr/Pikachu/releases/download/v0.2.3/pikachu-macos-x86_64.tar.gz"
+      sha256 "949598b783eb137966a097d57a52ed09831de12cebc86746633fa75fb390c15e"
     end
   end
 
   on_linux do
     # Static binaries (musl, with libcurl and mbedTLS built in): nothing else is needed.
     on_arm do
-      url "https://github.com/govijr/Pikachu/releases/download/v0.2.2/pikachu-linux-arm64.tar.gz"
-      sha256 "f8a26212e620625d7931c0734703d44c72798f857201c4657cf3c803917c6525"
+      url "https://github.com/govijr/Pikachu/releases/download/v0.2.3/pikachu-linux-arm64.tar.gz"
+      sha256 "a5b8692d2915c049722b98a01c4c78329cebe715ed652a8818979659dac6e579"
     end
     on_intel do
-      url "https://github.com/govijr/Pikachu/releases/download/v0.2.2/pikachu-linux-x86_64.tar.gz"
-      sha256 "3e7c6514436bf6d446cf67d0b12b88ef7aaeee522ae7419d1697838fc5dbf0e1"
+      url "https://github.com/govijr/Pikachu/releases/download/v0.2.3/pikachu-linux-x86_64.tar.gz"
+      sha256 "269db7978940a018041acda7abb93bcfa5649fb9a5b8c0cae0068b082970d373"
     end
   end
 
